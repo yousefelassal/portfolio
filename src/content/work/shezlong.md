@@ -5,11 +5,12 @@ dateStart: "10/01/2024"
 dateEnd: "PRESENT"
 ---
 
-Handled the entire stack from backend using NestJS to frontend using Angular.
+Built features end to end, with NestJS on the backend and Angular on the frontend.
 
-- Integrated payment gateways and handled processing payments.
-- Handled signing in with Google and Apple.
-- Developed an event driven IVR solution using AWS EventBridge and Lambda Functions.
-- Implemented virus scanning for uploaded files.
-- Architected and developed a provider agnostic sms service using strategy pattern.
-- Utilized RabbitMQ for event queuing.
+- Set up the AWS infrastructure for the B2B service. Deployed the NestJS backend to Amazon ECS with Docker, added GitHub Actions pipelines for staging, alpha, and production, and built the Angular frontend with AWS CodeBuild.
+- Integrated payment gateways and handled payment processing.
+- Added sign-in with Google and Apple.
+- Built an event-driven IVR solution using AWS EventBridge and Lambda.
+- Added virus scanning for uploaded files.
+- Designed and built a provider agnostic sms service, using the strategy pattern.
+- Used RabbitMQ to queue and process events.
