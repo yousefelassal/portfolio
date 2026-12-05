@@ -8,6 +8,7 @@ dateEnd: "PRESENT"
 Built features end to end, with NestJS on the backend and Angular on the frontend.
 
 - Set up the AWS infrastructure for the B2B service. Deployed the NestJS backend to Amazon ECS with Docker, added GitHub Actions pipelines for staging, alpha, and production, and built the Angular frontend with AWS CodeBuild.
+- Built go.shezlong.com, a short-link service that runs at the edge on Cloudflare Workers and Durable Objects.
 - Integrated payment gateways and handled payment processing.
 - Added sign-in with Google and Apple.
 - Built an event-driven IVR solution using AWS EventBridge and Lambda.
